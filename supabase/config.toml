@@ -1,0 +1,2 @@
+# Supabase CLI project settings. The migration workflows only need the project id.
+project_id = "vibe-app"

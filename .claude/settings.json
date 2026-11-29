@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "aspire-vibe": {
+      "source": {
+        "source": "github",
+        "repo": "aspirevibe/vibe-builder-kit"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "vibe-builder-kit@aspire-vibe": true
+  }
+}
